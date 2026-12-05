@@ -2,6 +2,7 @@
 layout: post
 title: "_The Fourth Dimension and the Bible_ (1922)"
 date: 2021-11-05 00:01:00 +0000
+mathjax: true
 tags:
   litclub
   math

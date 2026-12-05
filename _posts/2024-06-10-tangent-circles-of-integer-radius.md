@@ -2,6 +2,7 @@
 layout: post
 title: "Tangent circles of integer radius"
 date: 2024-06-10 00:01:00 +0000
+mathjax: true
 tags:
   help-wanted
   math

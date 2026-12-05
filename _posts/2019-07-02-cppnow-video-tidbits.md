@@ -2,6 +2,7 @@
 layout: post
 title: "C++Now video tidbits"
 date: 2019-07-02 00:01:00 +0000
+mathjax: true
 tags:
   blog-roundup
   cppnow

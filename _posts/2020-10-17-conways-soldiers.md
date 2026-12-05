@@ -2,6 +2,7 @@
 layout: post
 title: "Conway's Soldiers"
 date: 2020-10-17 00:01:00 +0000
+mathjax: true
 tags:
   blog-roundup
   puzzles

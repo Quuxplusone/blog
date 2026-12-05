@@ -2,6 +2,7 @@
 layout: post
 title: 'Bit patterns of `float`'
 date: 2021-09-05 00:01:00 +0000
+mathjax: true
 tags:
   how-to
   math

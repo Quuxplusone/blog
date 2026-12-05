@@ -2,6 +2,7 @@
 layout: post
 title: 'Sorting at compile time, part 2'
 date: 2024-02-20 00:01:00 +0000
+mathjax: true
 tags:
   benchmarks
   compile-time-performance

@@ -2,6 +2,7 @@
 layout: post
 title: "A cellular automaton that makes beautiful little patterns"
 date: 2019-07-27 00:01:00 +0000
+mathjax: true
 tags:
   cellular-automata
   digital-antiquaria

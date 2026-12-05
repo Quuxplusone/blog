@@ -2,6 +2,7 @@
 layout: post
 title: "What is 8÷2(2+2)?"
 date: 2019-08-01 00:01:00 +0000
+mathjax: true
 tags:
   math
   memes

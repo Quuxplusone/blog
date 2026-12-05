@@ -2,6 +2,7 @@
 layout: post
 title: "Peaceful Encampments, round 2"
 date: 2019-01-21 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

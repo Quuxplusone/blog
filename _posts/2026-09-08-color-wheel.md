@@ -2,6 +2,7 @@
 layout: post
 title: "Color Wheel combinatorics"
 date: 2026-09-08 00:01:00 +0000
+mathjax: true
 tags:
   board-games
   help-wanted

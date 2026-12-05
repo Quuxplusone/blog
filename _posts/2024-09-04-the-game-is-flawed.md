@@ -2,6 +2,7 @@
 layout: post
 title: "Nash equilibria in Ballmer's binary-search interview game"
 date: 2024-09-04 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

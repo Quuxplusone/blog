@@ -2,6 +2,7 @@
 layout: post
 title: "The best engineering interview question I've ever gotten, Part 1"
 date: 2022-01-06 00:01:00 +0000
+mathjax: true
 tags:
   sre
   war-stories

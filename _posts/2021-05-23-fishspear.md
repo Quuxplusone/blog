@@ -2,6 +2,7 @@
 layout: post
 title: 'The Fishspear priority queue algorithm'
 date: 2021-05-23 00:01:00 +0000
+mathjax: true
 tags:
   data-structures
   knuth

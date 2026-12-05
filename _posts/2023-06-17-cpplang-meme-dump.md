@@ -2,6 +2,7 @@
 layout: post
 title: "A small C++ meme dump"
 date: 2023-06-17 00:01:00 +0000
+mathjax: true
 tags:
   concepts
   cpplang-slack

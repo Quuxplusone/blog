@@ -2,6 +2,7 @@
 layout: post
 title: "Puzzle: Wolves and sheep"
 date: 2019-04-17 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

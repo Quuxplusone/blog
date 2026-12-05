@@ -2,6 +2,7 @@
 layout: post
 title: "Some St. Patrick's Day math"
 date: 2024-03-17 00:01:00 +0000
+mathjax: true
 tags:
   celebration-of-mind
   clement-wood

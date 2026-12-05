@@ -2,6 +2,7 @@
 layout: post
 title: "Colourfields"
 date: 2026-08-05 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

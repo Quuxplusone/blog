@@ -2,6 +2,7 @@
 layout: post
 title: 'MathJax in Jekyll'
 date: 2018-08-05 00:02:00 +0000
+mathjax: true
 tags:
   how-to
   knuth

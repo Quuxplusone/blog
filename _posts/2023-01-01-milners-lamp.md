@@ -2,6 +2,7 @@
 layout: post
 title: "Milner's lamp"
 date: 2023-01-01 00:01:00 +0000
+mathjax: true
 tags:
   math
   old-shit

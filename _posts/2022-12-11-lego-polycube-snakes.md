@@ -2,6 +2,7 @@
 layout: post
 title: "Lego polycube snakes"
 date: 2022-12-11 00:01:00 +0000
+mathjax: true
 tags:
   lego
   math

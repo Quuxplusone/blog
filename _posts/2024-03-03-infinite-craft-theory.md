@@ -2,6 +2,7 @@
 layout: post
 title: 'The algebraic structure of _Infinite Craft_'
 date: 2024-03-03 00:01:00 +0000
+mathjax: true
 tags:
   knuth
   math

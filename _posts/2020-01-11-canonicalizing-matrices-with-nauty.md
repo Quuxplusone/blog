@@ -2,6 +2,7 @@
 layout: post
 title: 'Canonicalizing {0,1}-matrices with Nauty'
 date: 2020-01-11 00:01:00 +0000
+mathjax: true
 tags:
   math
 ---

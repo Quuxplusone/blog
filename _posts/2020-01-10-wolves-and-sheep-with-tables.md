@@ -2,6 +2,7 @@
 layout: post
 title: 'Wolves and Sheep, with tables'
 date: 2020-01-10 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

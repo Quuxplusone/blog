@@ -2,6 +2,7 @@
 layout: post
 title: "Pentoprimality"
 date: 2024-01-15 00:01:00 +0000
+mathjax: true
 tags:
   math
   pretty-pictures

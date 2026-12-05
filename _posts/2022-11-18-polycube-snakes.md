@@ -2,6 +2,7 @@
 layout: post
 title: "Polycube snakes and ouroboroi"
 date: 2022-11-18 00:01:00 +0000
+mathjax: true
 tags:
   celebration-of-mind
   coroutines

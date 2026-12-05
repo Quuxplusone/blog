@@ -2,6 +2,7 @@
 layout: post
 title: "Dante's hypersphere in THREE.js"
 date: 2025-02-02 00:01:00 +0000
+mathjax: true
 tags:
   dante
   help-wanted

@@ -2,6 +2,7 @@
 layout: post
 title: "Notes on Prince Rupert's Problem"
 date: 2019-07-22 00:01:00 +0000
+mathjax: true
 tags:
   math
   science

@@ -2,6 +2,7 @@
 layout: post
 title: "Field-testing `-Wassign-to-class-rvalue`"
 date: 2024-12-13 00:01:00 +0000
+mathjax: true
 tags:
   compiler-diagnostics
   llvm

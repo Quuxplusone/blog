@@ -2,6 +2,7 @@
 layout: post
 title: 'Two approaches to secret sharing: math vs. blockchain'
 date: 2020-02-12 00:02:00 +0000
+mathjax: true
 tags:
   esolang
   math

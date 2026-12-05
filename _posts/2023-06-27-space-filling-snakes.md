@@ -2,6 +2,7 @@
 layout: post
 title: "Space-filling polycube snakes"
 date: 2023-06-27 00:01:00 +0000
+mathjax: true
 tags:
   celebration-of-mind
   math

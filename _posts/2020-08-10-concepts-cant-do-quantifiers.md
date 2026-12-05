@@ -2,6 +2,7 @@
 layout: post
 title: "Concepts can't do quantifiers"
 date: 2020-08-10 00:01:00 +0000
+mathjax: true
 tags:
   concepts
 excerpt: |

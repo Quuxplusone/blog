@@ -2,6 +2,7 @@
 layout: post
 title: 'What does the Standard mean by "`_traits`"?'
 date: 2018-07-14 00:01:00 +0000
+mathjax: true
 tags:
   allocators
   customization-points

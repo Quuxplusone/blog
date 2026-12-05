@@ -2,6 +2,7 @@
 layout: post
 title: 'Quantum Computing for the Determined'
 date: 2018-08-05 00:01:00 +0000
+mathjax: true
 tags:
   blog-roundup
   math

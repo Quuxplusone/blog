@@ -2,6 +2,7 @@
 layout: post
 title: "Happy 109th birthday, Martin Gardner!"
 date: 2023-10-21 00:01:00 +0000
+mathjax: true
 tags:
   celebration-of-mind
   math

@@ -2,6 +2,7 @@
 layout: post
 title: "Interconverting `std::function` with `copyable_function`"
 date: 2026-07-26 00:01:00 +0000
+mathjax: true
 tags:
   benchmarks
   implementation-divergence

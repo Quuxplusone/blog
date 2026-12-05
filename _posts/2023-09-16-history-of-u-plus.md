@@ -2,6 +2,7 @@
 layout: post
 title: "Blog roundup: U+, Bloomfield, Stuka, Gino"
 date: 2023-09-16 00:01:00 +0000
+mathjax: true
 tags:
   blog-roundup
   science

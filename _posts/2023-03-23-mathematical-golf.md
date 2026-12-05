@@ -2,6 +2,7 @@
 layout: post
 title: "Mathematical golf"
 date: 2023-03-23 00:01:00 +0000
+mathjax: true
 tags:
   board-games
   clement-wood

@@ -2,6 +2,7 @@
 layout: post
 title: 'The Tau Manifesto'
 date: 2020-03-14 00:01:00 +0000
+mathjax: true
 tags:
   blog-roundup
   math

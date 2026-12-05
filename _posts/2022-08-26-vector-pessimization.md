@@ -2,6 +2,7 @@
 layout: post
 title: 'What is the "vector pessimization"?'
 date: 2022-08-26 00:01:00 +0000
+mathjax: true
 tags:
   c++-learner-track
   exception-handling

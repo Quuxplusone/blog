@@ -2,6 +2,7 @@
 layout: post
 title: 'Sorting `integer_sequence` at compile time'
 date: 2024-02-19 00:01:00 +0000
+mathjax: true
 tags:
   benchmarks
   compile-time-performance

@@ -2,6 +2,7 @@
 layout: post
 title: 'Buddhabrot'
 date: 2021-07-27 00:01:00 +0000
+mathjax: true
 tags:
   math
   pretty-pictures

@@ -2,6 +2,7 @@
 layout: post
 title: "Recent miscellany: 1D glider, flags, stripes, and telephony"
 date: 2025-12-07 00:01:00 +0000
+mathjax: true
 tags:
   cellular-automata
   gilbert-and-sullivan

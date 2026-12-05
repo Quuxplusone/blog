@@ -2,6 +2,7 @@
 layout: post
 title: "Polyomino strips, snakes, and ouroboroi"
 date: 2022-12-08 00:01:00 +0000
+mathjax: true
 tags:
   math
   pretty-pictures

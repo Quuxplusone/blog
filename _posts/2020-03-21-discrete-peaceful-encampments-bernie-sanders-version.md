@@ -2,6 +2,7 @@
 layout: post
 title: "Discrete Peaceful Encampments, Bernie Sanders version"
 date: 2020-03-21 00:01:00 +0000
+mathjax: true
 tags:
   litclub
   math

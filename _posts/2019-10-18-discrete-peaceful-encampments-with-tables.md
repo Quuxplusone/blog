@@ -2,6 +2,7 @@
 layout: post
 title: "Discrete Peaceful Encampments, with tables"
 date: 2019-10-18 00:02:00 +0000
+mathjax: true
 tags:
   math
   puzzles

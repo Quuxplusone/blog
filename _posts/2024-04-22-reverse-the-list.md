@@ -2,6 +2,7 @@
 layout: post
 title: "Reverse the List of Integers"
 date: 2024-04-22 00:01:00 +0000
+mathjax: true
 tags:
   math
   puzzles

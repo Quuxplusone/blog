@@ -2,6 +2,7 @@
 layout: post
 title: "The peasants are revolting"
 date: 2021-09-30 00:01:00 +0000
+mathjax: true
 tags:
   jokes
   litclub
