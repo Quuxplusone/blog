@@ -8,6 +8,7 @@ tags:
   litclub
   memes
   typography
+  unicode
 ---
 
 This past weekend I finished reading Gretchen McCulloch's

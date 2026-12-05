@@ -5,6 +5,7 @@ date: 2026-06-12 00:01:00 +0000
 tags:
   linguistics
   typography
+  unicode
 ---
 
 From Louis Godart's _The Phaistos Disc: The Enigma of an Aegean Script_ (1994,

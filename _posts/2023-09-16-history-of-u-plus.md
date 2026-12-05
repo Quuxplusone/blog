@@ -8,6 +8,7 @@ tags:
   science
   today-i-learned
   typography
+  unicode
 ---
 
 In [this 2005 message to the unicode-ml mailing list](https://unicode.org/mail-arch/unicode-ml/y2005-m11/0060.html),

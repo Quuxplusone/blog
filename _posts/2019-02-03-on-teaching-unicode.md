@@ -4,7 +4,7 @@ title: "On teaching Unicode in C++"
 date: 2019-02-03 00:02:00 +0000
 tags:
   rant
-  typography
+  unicode
 ---
 
 [I made the following three posts](https://groups.google.com/a/isocpp.org/forum/#!topic/sg20/-SZWOS1Odjc)
