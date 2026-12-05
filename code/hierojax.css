@@ -1,10 +1,4 @@
-@font-face {
-	font-family: 'Hieroglyphic';
-	src: url('NewGardiner.otf') format('opentype');
-}
-
 .hierojax-source {
-	font-family: Hieroglyphic;
 	font-size: 20px;
 	letter-spacing: 2px;
 }
@@ -28,7 +22,6 @@
 }
 
 .hierojax {
-	font-family: Hieroglyphic;
 	display: inline-block;
 	position: relative;
 	vertical-align: -0.1em;
@@ -77,12 +70,7 @@
 	font-size: 0;
 }
 
-.hierojax-svg-sign {
-	font-family: Hieroglyphic;
-}
-
 .hierojax-svg-visual {
-	font-family: Hieroglyphic;
 	user-select: none;
 	-webkit-user-select: none;
 	-ms-user-select: none;

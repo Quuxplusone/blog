@@ -1866,17 +1866,12 @@ class PrintedSVG extends PrintedAny {
 		return new PrintedSVG(element, w, h, wAccum, yAccum, reversed, options);
 	}
 	static internalCSS() {
-		const font = PrintedSVG.EXTERNAL_FONT;
 		return `
-@font-face {
-	font-family: 'NewGardiner';
-	src: url('${font}') format('opentype');
-}
 .hierojax-svg-sign {
-	font-family: NewGardiner;
+	font-family: sans-serif;
 }
 .hierojax-svg-visual {
-	font-family: NewGardiner;
+	font-family: sans-serif;
 	user-select: none;
 	-webkit-user-select: none;
 	-moz-user-select: none;
@@ -1898,7 +1893,6 @@ class PrintedSVG extends PrintedAny {
 }`;
 	}
 }
-PrintedSVG.EXTERNAL_FONT = 'NewGardiner.otf';
 
 class Group {
 	scale;
@@ -4565,26 +4559,10 @@ class HieroJax {
 	}
 
 	startLoadingFonts() {
-		const hierojax = this;
-		this.fonts = [ new FontFace('Hieroglyphic', 'url(NewGardiner.otf)') ];
-		this.nFonts = this.fonts.length;
-		this.nFontsLoaded = 0;
-		this.fonts.forEach(f => { f.load().then((font) => {
-			document.fonts.add(font);
-			hierojax.nFontsLoaded++; });
-		});
 	}
 
 	waitForFonts(f, c) {
-		const hierojax = this;
-		if (this.nFonts == this.nFontsLoaded) {
 			f();
-		} else if (c > 40) {
-//			alert('Seems unable to load fonts; perhaps try again later?');
-		} else {
-			const wait = c == 0 ? 5 : c == 1 ? 50 : c < 5 ? 100 : 1000;
-			setTimeout(function(){ hierojax.waitForFonts(f, c+1); }, wait);
-		}
 	}
 
 	processFragments() {
