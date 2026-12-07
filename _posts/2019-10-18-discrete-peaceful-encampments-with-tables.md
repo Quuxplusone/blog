@@ -95,7 +95,8 @@ lower bound for $$f(12,5)$$; but $$g(12,5)$$ might be either greater than 10 or
 (if it turns out that $$f(12,5)>4$$) less than 10.
 
 Also notice that for example on an 11x11 board you can encamp 8+8+11 queens
-or 8+9+10 queens, but not (as far as I know) 8+9+11. So $$f(11,3) = 8$$ and $$g(11,3) = 11$$,
+or 8+9+10 queens, but not 8+9+11. (Update, 2026-12-07: Dmitri Domnin verified
+via computer search that 8+9+11 is impossible.) So $$f(11,3) = 8$$ and $$g(11,3) = 11$$,
 but it would be reasonable to imagine defining some related sequence $$h$$ such that $$h(11,3) = 10$$.
 Define a set of army sizes to be more "equitable" than another if it's lexicographically greater
 when sorted, so for example (8,9,9) is more equitable than either (8,8,8) or (8,8,100). Then we
