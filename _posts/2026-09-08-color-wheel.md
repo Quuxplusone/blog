@@ -47,7 +47,7 @@ and the best possible move replaces 8 components with 2. Five perfect moves
 could reduce the number of components to 10, but a solved board has even fewer
 (no more than 7).
 
-> UPDATE, 2026-11-27: A correspondent provides the sketch of a proof that every
+> UPDATE, 2026-11-27: Dmitri Domnin provides the sketch of a proof that every
 > Color Wheel game must take at least seven moves to complete. Instead of looking
 > at the 40 spaces, look at the 50 edges _between_ spaces. Call an edge "monochromatic"
 > if it separates two pieces of the same color. The game starts with zero monochromatic
@@ -87,7 +87,8 @@ never ran more than once. Fixing that bug made the solver run about five times a
 but improved its mean solution length by about 2.2 moves. Meanwhile, _his_ vibe-coded
 solver found a 23-move solution for a board that took my solver 45 moves, and a 21-move
 solution for a board that took me 41. So "this solver is bad" is certainly supported
-by the evidence.
+by the evidence. See ["Color Wheel combinatorics, round 2"](/blog/2026/12/07/color-wheel-2/) (2026-12-07)
+for a vastly better solver.
 
 ![Histogram of solution lengths found by the buggy solver](/blog/images/2026-09-08-old-solver-histogram.png)
 
