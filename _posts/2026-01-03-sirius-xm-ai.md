@@ -117,3 +117,11 @@ investment in the conversation to be frustratingly inflexible.
 (But if it had been, then I would have pressed `0` until a human
 showed up. Sirius presumably knows this, and knows that it can't
 save money on call centers unless people _like_ interacting with its AI.)
+
+---
+
+UPDATE, 2026-12-16: Sirius XM's AI, "Harmony," has grown out of the phrase
+"all in," but still gives good deals. Again this year it offered $7.99 unprompted.
+I countered with $4.99; it offered $5.99, and I accepted. The whole call took
+only 4 minutes, and I think most of that was occupied with reciting the
+terms and conditions.
