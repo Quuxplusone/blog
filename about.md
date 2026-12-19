@@ -5,14 +5,14 @@ permalink: /about/
 ---
 
 <div style="display: block; float: right; width: 150px; height: 100%; margin-left: 2em; margin-right: -10%;">
-  <img style="width: 100%; margin-top: 0.5em;" src="/blog/images/about-tewa.jpg">
+  <img style="width: 100%; margin-top: 0.5em;" src="/blog/images/about-tewa.jpg" title="RIP Tewa, 1998–2026">
   <img style="width: 100%; margin-top: 0.5em;" src="/blog/images/about-cctbg.jpg">
   <img style="width: 100%; margin-top: 0.5em;" src="/blog/images/about-toppers.jpg">
   <img style="width: 100%; margin-top: 0.5em;" src="/blog/images/about-accu.jpg">
 </div>
 
 Arthur O'Dwyer lives and works in Westchester, New York, with his lovely wife Sam
-and their two cats and ball python.
+and their cat and ball python.
 
 I started this blog in March 2018 so that I'd have a place to dump short essays on C++ topics.
 I might occasionally say things that aren't about C++, too.
