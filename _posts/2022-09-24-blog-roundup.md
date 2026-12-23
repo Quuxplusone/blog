@@ -4,6 +4,7 @@ title: "What I'm reading lately: Borges, Jung, Hitchcock"
 date: 2022-09-24 00:01:00 +0000
 tags:
   blog-roundup
+  borges
   litclub
   movies
 ---

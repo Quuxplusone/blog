@@ -3,6 +3,7 @@ layout: post
 title: "Parallel epigrams in Borges and Butler"
 date: 2025-09-09 00:01:00 +0000
 tags:
+  borges
   litclub
 ---
 

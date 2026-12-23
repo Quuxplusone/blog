@@ -3,6 +3,7 @@ layout: post
 title: "A poem all in dactylic noun substantives, part 1"
 date: 2025-08-28 00:01:00 +0000
 tags:
+  borges
   poetry
   word-ways
 excerpt: |
