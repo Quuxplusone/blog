@@ -56,8 +56,9 @@ in the first place.
 
 As usual with this sort of thing, I'll offer a bug bounty: if you find
 a mistake on that page, [send me an email](mailto:arthur.j.odwyer@gmail.com) and
-I'll send you $5. (Per error that you're the first to report. I expect
-these days that someone'll throw an LLM at it, so let me add an "AI rider":
-if your agent sends me an unwieldy number of suggestions, I reserve the right
-to look at them and fix any that are real, but if an obviously LLM-generated
-list has more false positives than true positives, you won't get any bounty.)
+I'll send you $1 per error that you're the first to report. (At first I
+said $5, which resulted in a _lot_ of LLM agents sending a _lot_ of true positives —
+about 400 lines of HTML changed as a result — and a _lot_ of duplicates
+and a _lot_ of false positives (although fewer false positives than true
+positives). Now that we've likely reached diminishing returns, I'm decreasing
+the bounty, hoping to decrease the number of LLMs in my inbox.)
