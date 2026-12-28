@@ -7,6 +7,7 @@ tags:
   hofstadter
   poetry
   transcription
+  translation
   web
   word-ways
 excerpt: |

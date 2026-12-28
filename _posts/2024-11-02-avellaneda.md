@@ -7,6 +7,7 @@ tags:
   litclub
   old-shit
   transcription
+  translation
 excerpt: |
   Earlier this year I joined a book club reading _Don Quijote_ and got deep enough into it to seek out
   the "false second volume of _Quijote_" of [Alonso Fernández de Avellaneda](https://en.wikipedia.org/wiki/Alonso_Fern%C3%A1ndez_de_Avellaneda),

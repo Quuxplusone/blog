@@ -10,6 +10,7 @@ tags:
   old-shit
   pretty-pictures
   transcription
+  translation
   typography
   unicode
   web

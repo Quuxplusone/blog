@@ -7,6 +7,7 @@ tags:
   borges
   litclub
   movies
+  translation
 ---
 
 The other day I read Jorge Luis Borges' short story
