@@ -202,7 +202,7 @@ San Francisco's Gilbert & Sullivan troupe, the Lamplighters, published through
 a recording of their 1995 gala performance, _Rosencrantz & Guildenstern's Excellent Adventure_.
 It's "back in the vault" now, sadly — [the YouTube link](https://www.youtube.com/watch?v=7MfajzQRYJs)
 is private — but it is absolutely delightful. Meanwhile, NYC's Blue Hill Troupe staged
-an excellent performance of G&S's rarely-performed _Grand Duke_
+an excellent performance of G&S's rarely-performed _Grand Duke_.
 
 In 2025 I binge-watched the entirety of HBO's _The Wire_. Highly recommended.
 
@@ -266,4 +266,10 @@ _The King's Whore_ (1990),
 _Jurassic World: Rebirth_ (2025),
 and _The Empty Man_ (2020).
 
-My complete 635-element list is [here](/blog/code/2025-12-31-media-roundup.html).
+My complete 635-item list is [here](/blog/code/2025-12-31-media-roundup.html).
+
+---
+
+Subsequently:
+
+* ["What I watched and read this year"](/blog/2026/12/31/media-roundup/) (2026-12-31)

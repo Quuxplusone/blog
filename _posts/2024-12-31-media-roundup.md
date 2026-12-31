@@ -47,7 +47,7 @@ same thorny questions of length re: poetry. I confidently recorded Alexander Pop
 [_Essay on Criticism_](https://www.poetryfoundation.org/articles/69379/an-essay-on-criticism) in June
 (and gave it a star); but it felt silly to record Coleridge's [_Kubla Khan_](https://en.wikipedia.org/wiki/Kubla_Khan)
 in December, and I certainly didn't record ["’Ware Wire"](/blog/2018/06/20/ware-wire/)
-or "Dulce et Decorum Est" or ["Nix"](https://www.bethanyabelseth.com/carmina-tempestiva.html).
+or "Dulce et Decorum Est" or ["Nix"](/blog/2026/12/23/nix/).
 
 I also didn't record "music" as a category. I very, very rarely sit down and listen to music
 as an activity in itself. (Exception this month: Buckner & Garcia's [_Pac-Man Fever_](https://en.wikipedia.org/wiki/Pac-Man_Fever_(album)) (1982).
@@ -318,7 +318,7 @@ On the other hand, _Hundreds of Beavers_ (2022) earned its star on the small scr
 |---|---|
 | ![](/blog/images/2024-12-31-be-slalom.png) | ![](/blog/images/2024-12-31-f-slalom.png) |
 
-My complete 507-element list is [here](/blog/code/2024-12-31-media-roundup.html).
+My complete 507-item list is [here](/blog/code/2024-12-31-media-roundup.html).
 
 ---
 
