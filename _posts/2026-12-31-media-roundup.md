@@ -54,7 +54,7 @@ Many "constellations" in my list center around works discussed in book clubs.
 In 2026, book clubs in which I participated finished Chaucer's _Canterbury Tales_,
 _Beowulf_ (I recommend [Seamus Heaney's excellent translation](https://link.amazon/B02b5Emit)),
 Gabriel García Márquez's _One Hundred Years of Solitude_,
-and Mary Shelley's _Frankenstein_.
+Mary Shelley's _Frankenstein_, and Arthur Schopenhauer's _The World as Will and Representation_.
 
 My book-club-related journal-article consumption was way down this year. Last year's 102 `j` items included
 at least 4 related to the _Divine Comedy_, 2 on _Candide_, 21 on the _Aeneid_, and 28 on the _Canterbury Tales_.
@@ -162,6 +162,16 @@ everyone from _Bone_ to _Calvin & Hobbes_ claims it as an influence. But I'd
 never experienced _Pogo_ in its natural habitat. I found it laugh-out-loud funny,
 and inventive, and biting, and erudite in its way. I'm a _Pogo_ convert.
 
+This year I finally read _Dune_ (1965) cover-to-cover. I found it really good
+(although I guess I didn't give it a star here). Upon finishing the book, I
+intended to immediately rewatch Denis Villeneuve's bad and David Lynch's excellent
+film adaptations for comparison; but in fact it took me nine months to get around
+to the latter. (I watched John Harrison's Sci Fi Channel miniseries
+_Frank Herbert's Dune_ in between.) I was surprised how loose Lynch's adaptation
+is (for example, his invention of ["weirding modules"](https://dune.fandom.com/wiki/Weirding_Module),
+and his cutting of at least two duels I would have thought indispensable).
+Now I need to read the book again.
+
 <div class="smaller">
 2026-02-08 e James Elroy Flecker, Collected Poems (1916) &#x2B50;<br>
 2026-02-08 e James Elroy Flecker, The Bridge of Fire (1916) &#x2B50;<br>
@@ -266,6 +276,12 @@ I was thinking the other day about who could play Nick and Nora Charles in a 202
 2026-12-29 t Vince Gilligan, Breaking Bad S3 (2010) &#x2B50;&#x2672;
 </div>
 
+Not reflected in the fossil record: my continued sporadic bingeing of
+military historian Bret Devereaux's [_ACOUP_](https://acoup.blog/)
+([he loves](https://acoup.blog/2021/11/05/miscellanea-reflections-on-the-sands-of-dune/)
+the Villeneuve _Dune_, btw) and Matt Levine's
+[_Money Stuff_](https://www.bloomberg.com/account/newsletters/money-stuff).
+
 ## Anti-recommendations
 
 Movies I abandoned with a &#x1F5D1; this year included
@@ -278,8 +294,8 @@ _Night Train to Terror_ (1985),
 _The Pentagon Wars_ (1998; awful boring for a comedy),
 Melissa McCarthy vehicle _The Boss_ (2016),
 _Crackcoon_ (2024; it doesn't pretend to be good),
-Chloé Zhao's _Hamnet_ (2025; so slow!),
-_They Will Kill You_ (2026) and
+Chloé Zhao's _Hamnet_ (2025),
+_They Will Kill You_ (2026), and
 _Mother Mary_ (2026).
 
 Movies I finished with a &#x1F5D1; this year included
@@ -288,7 +304,7 @@ _Evil Dead Rise_ (2023),
 _After the Hunt_ (2025),
 _Predator: Badlands_ (2025),
 _Captain America: Brave New World_ (2025),
-_Opus_ (2025),
+_Opus_ (2025), and
 _Matchbox_ (2026; perhaps overly harsh, but there's no question it's a bad movie).
 
 Every film in the rebooted _Evil Dead_ series has sucked; I expect this will
@@ -301,5 +317,27 @@ Mark Anthony Green's debut film _Opus_, on the other hand, belongs to the
 category of intensely boring "rich people are perverse" movies that also
 includes _Triangle of Sadness_ (2022), _The Menu_ (2022), and (albeit less boring)
 _Ready or Not_ (2019).
+
+## Books received
+
+Back in June, a correspondent asked how much I spend on books. I had no idea.
+So for the second half of 2026 I also tried to track every book that entered
+or left the house, along with its page count and whether any money was involved.
+Thus I can say that in the latter half of 2026 I received:
+
+- 10 books (2160pp, $404) from online shopping (eBay, Amazon, and publishers' sites)
+- 7 books (1090pp, $37) from in-person shopping (yard sales, library book sales, and gift shops)
+- 9 books (1820pp) as gifts or prizes (that is, books I did not choose)
+- 7 books (1770pp) from little libraries or other free sources
+
+And I (as my mom likes to say) deaccessioned:
+
+- 16 books (2990pp) as gifts
+- 24 books (5350pp) to little libraries
+- 12 books (3890pp) to our public library's annual book sale
+
+I also sent out three DVDs via [SwapaDVD.com](https://swapadvd.com/) and received two.
+
+---
 
 My complete 564-item list is [here](/blog/code/2026-12-31-media-roundup.html).
